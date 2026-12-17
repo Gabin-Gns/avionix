@@ -1,0 +1,31 @@
+# Configuration privée
+/config/config.php
+/config/*.local.php
+.env
+.env.*
+*.pem
+*.key
+.htpasswd
+
+# Structure uniquement
+*.sql
+!/bdd/schema.sql
+*.sql.*
+/docs/
+/sauvegardes/
+/backups/
+*.zip
+*.gz
+*.bak
+*.csv
+*.xlsx
+*.docx
+*.pdf
+*.log
+error_log*
+.vscode/
+.idea/
+vendor/
+node_modules/
+.DS_Store
+Thumbs.db
